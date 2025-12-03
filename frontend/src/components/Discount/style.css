@@ -1,0 +1,13 @@
+.discount-banner {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 40px 0;
+}
+
+.banner-img {
+  width: 100%;
+  max-width: 1900px;
+  border-radius: 12px;
+  object-fit: cover;
+}

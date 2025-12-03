@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600;700;800&display=swap');
+
+.banner-header {
+    height: 115vh;
+    background-color: #fff0f0;
+    display: flex;
+    justify-content: center;    
+    align-items: self-start;
+    background-image: url("../../../assets/images/imagemDeFundo.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.banner {
+    width: 1501.43px;
+    height: 5844.56px;
+    background-image: url("../../../assets/images/imagemDeFundo.svg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 150px;
+    font-family: "Montserrat", sans-serif;
+}
+
+.banner-content {
+    text-align: left;
+    color: #543535;
+}
+
+.banner-title {
+    font-size: 48px;
+    font-weight: 300;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+.banner-highlight {
+    font-size: 60px;
+    font-weight: 800;
+    margin: 0;
+    color: #9c4f46;
+}
+
+.banner-subtitle {
+    font-size: 24px;
+    font-weight: 300;
+    margin-top: 10px;
+    color: #4b3c3b;
+}
+
+.pesquisa {
+  width: 320px;
+  padding: 12px 45px 12px 20px;
+  border-radius: 30px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  color: #555;
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  background-image: url(../../assets/pesquisa.svg);
+  background-repeat: no-repeat;
+  background-position: right 15px center;
+  background-size: 20px;
+}
+ 
+
+
+header {
+  display: flex;
+  flex-direction: column;  
+  margin-top: 50px;
+}
+ 
+header p {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+ 
+.nav-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+ 
+.list-style {
+  list-style: none;
+  align-items: center;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+ 
+.nav-header ul li a {
+  color: #9E574B;
+  text-decoration: none;
+  font-size: 20px;
+  font-family: "Poppins", sans-serif;
+}
+ 
+.header-total {
+  gap: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: "Poppins", sans-serif;
+}
+ 
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+ 
+.localizacao,
+.usuario {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-family: "Poppins", sans-serif;
+  color: #555;
+}
+ 
+.localizacao span,
+.usuario span {
+  color: #9E574B;
+  font-weight: 500;
+}
+ 
+.localizacao img,
+.usuario img {
+  width: 22px;
+  height: 22px;
+}
+ 
+.localizacao p,
+.usuario p {
+  margin: 0;
+  line-height: 1.2;
+  display: block;
+}
+ 
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: "Poppins", sans-serif;
+}
+ 
+.header-inteiro {
+  background-color: white;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: space-around;
+}
+ 
+.pesquisa{
+  font-family: "Poppins", sans-serif;
+}
