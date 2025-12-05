@@ -4,6 +4,7 @@ import TopBar from "../../components/TopBar"
 import Products from "../../components/products"
 import Discount from "../../components/Discount"
 import CurvedLoop from "../../components/curvedLoop"
+import Lancamentos from "../../components/lancamentos"
 
 export const Home = () => {
     return (
@@ -13,6 +14,7 @@ export const Home = () => {
             <TopBar />
             <Products />
             <Discount />
+            <Lancamentos />
             <Footer />
         </>
     )

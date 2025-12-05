@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap');
 
 .best-container {
   text-align: center;
@@ -11,6 +12,7 @@
   margin-bottom: 25px;
   color: #7a4a42;
   font-weight: 700;
+  font-family: poppins, sans-serif;
 }
 
 .carousel-wrapper {
@@ -31,7 +33,7 @@
   border-radius: 50%;
   box-shadow: 0 2px 5px rgba(0,0,0,0.2);
   z-index: 3;
-  transition: background 0.2s;
+  transition: background 0.3s;
 }
 
 .arrow:hover {
@@ -54,8 +56,8 @@
 .card {
   min-width: 300px;
   background-color: #fff;
-  border-radius: 25px;
-  box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+  border-radius: 50px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
   overflow: hidden;
   transition: transform 0.2s ease;
 }
@@ -65,8 +67,8 @@
 }
 
 .card-img {
-  width: 100%;
-  height: 240px;
+  width: 299px;
+  height: 302px;
   object-fit: cover;
 }
 
@@ -84,24 +86,29 @@
   font-size: 16px;
   font-weight: 700;
   margin-bottom: 5px;
+  font-family: quicksand, sans-serif;
 }
 
 .card-desc {
   font-size: 13px;
-  color: #555;
+  color: #161616;
   margin-bottom: 5px;
+  font-family: var(--font-familylight);
 }
 
 .price {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
   font-size: 15px;
-  font-weight: 700;
+  font-weight: 800;
   color: #7a4a42;
 }
 
 .button-products {
   margin-top: 20px;
   padding: 12px 35px;
-  background-color: #c8a39b;
+  background-color: #CD978D;
   color: #fff;
   border: none;
   border-radius: 25px;
